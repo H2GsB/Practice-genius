@@ -1,0 +1,7 @@
+{
+  "name": "Music Genius Academy",
+  "description": "Uma plataforma educacional inovadora que democratiza o ensino musical através da neurociência, prática deliberada e comunidade colaborativa.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
